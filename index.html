@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Val d'Oise Entretien — Entreprise de nettoyage professionnelle à Cergy</title>
+  <meta name="description" content="Val d'Oise Entretien : entreprise de nettoyage professionnelle depuis 1980. Nettoyage de locaux, de sols, fin de chantier et nettoyage industriel en Val d'Oise.">
+
+  <!-- Preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Critical CSS inline -->
+  <style>
+    :root{--canvas:#FAFAFA;--accent:#1E40AF;}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+    body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--canvas);overflow-x:hidden;}
+    #header{position:fixed;top:0;left:0;right:0;z-index:900;padding:1rem clamp(1rem,3vw,2rem);pointer-events:none;}
+    .nav-wrapper{pointer-events:all;display:flex;align-items:center;justify-content:space-between;gap:1rem;max-width:1400px;margin:0 auto;background:rgba(250,250,250,0.85);backdrop-filter:blur(24px);border:1px solid rgba(255,255,255,0.75);border-radius:999px;padding:0.5rem 0.625rem 0.5rem 1.25rem;}
+    .hero{min-height:100dvh;display:grid;grid-template-columns:52% 1fr;}
+  </style>
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════
+     HEADER — Floating Glass Pill
+════════════════════════════════════════════════════════ -->
+<header id="header" role="banner">
+  <div class="nav-wrapper">
+
+    <!-- Logo -->
+    <a href="index.html" class="nav-logo" aria-label="VOE Nettoyage — Accueil">
+      <img src="images/logo_SansFond.png" alt="Val d'Oise Entretien logo" width="120" height="42">
+    </a>
+
+    <!-- Nav desktop -->
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="index.html" data-nav class="active">Accueil</a>
+      <a href="a-propos.html" data-nav>À propos</a>
+
+      <div class="nav-dropdown">
+        <a href="nettoyage-locaux.html" data-nav aria-haspopup="true">
+          Nettoyage de locaux
+          <svg class="nav-dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="nettoyage-locaux.html" role="menuitem">Bureaux & copropriétés</a>
+          <a href="nettoyage-locaux.html" role="menuitem">Hôtels & restaurants</a>
+          <a href="nettoyage-locaux.html" role="menuitem">Cabinets médicaux</a>
+          <a href="nettoyage-locaux.html" role="menuitem">Nettoyage de vitres</a>
+        </div>
+      </div>
+
+      <a href="nettoyage-sols.html" data-nav>Nettoyage de sols</a>
+      <a href="nettoyage-fin-chantier.html" data-nav>Fin de chantier</a>
+
+      <div class="nav-dropdown">
+        <a href="nettoyage-industriel.html" data-nav aria-haspopup="true">
+          Nettoyage industriel
+          <svg class="nav-dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="nettoyage-industriel.html" role="menuitem">Entrepôts & usines</a>
+          <a href="nettoyage-industriel.html" role="menuitem">Machines & équipements</a>
+          <a href="nettoyage-industriel.html" role="menuitem">Panneaux solaires</a>
+        </div>
+      </div>
+
+      <a href="contact.html" data-nav>Contact</a>
+    </nav>
+
+    <!-- Actions -->
+    <div class="nav-actions">
+      <a href="contact.html" class="btn btn-primary" style="font-size:0.875rem;padding:0.625rem 1.25rem;">
+        Devis gratuit
+      </a>
+      <button class="nav-hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="sidebar">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<!-- ═══════════════════════════════════════════════════════
+     SIDEBAR OFF-CANVAS (mobile/tablette)
+════════════════════════════════════════════════════════ -->
+<div id="sidebar-overlay" aria-hidden="true"></div>
+
+<aside id="sidebar" role="dialog" aria-label="Menu de navigation" aria-modal="true">
+  <div class="sidebar-header">
+    <a href="index.html" class="sidebar-logo">
+      <img src="images/logo_SansFond.png" alt="Val d'Oise Entretien" width="110" height="40">
+    </a>
+    <button class="sidebar-close" aria-label="Fermer le menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+  </div>
+
+  <nav class="sidebar-nav" aria-label="Navigation mobile">
+    <a href="index.html" data-nav class="active">Accueil</a>
+    <a href="a-propos.html" data-nav>À propos</a>
+    <span class="sidebar-group-label">Nos services</span>
+    <a href="nettoyage-locaux.html" data-nav>Nettoyage de locaux</a>
+    <a href="nettoyage-locaux.html" class="sub">— Bureaux & copropriétés</a>
+    <a href="nettoyage-locaux.html" class="sub">— Hôtels & restaurants</a>
+    <a href="nettoyage-sols.html" data-nav>Nettoyage de sols</a>
+    <a href="nettoyage-fin-chantier.html" data-nav>Fin de chantier</a>
+    <a href="nettoyage-industriel.html" data-nav>Nettoyage industriel</a>
+    <a href="contact.html" data-nav>Contact</a>
+  </nav>
+
+  <div class="sidebar-footer">
+    <div class="sidebar-contact-row">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span>7 Rue du Clos Pollet, 95620 Parmain</span>
+    </div>
+    <div class="sidebar-contact-row">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
+      <span>Envoyez-nous un e-mail</span>
+    </div>
+    <a href="contact.html" class="btn btn-primary">
+      Demander un devis
+      <span class="btn-icon" aria-hidden="true">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </span>
+    </a>
+  </div>
+</aside>
+
+<!-- ═══════════════════════════════════════════════════════
+     HERO — Editorial Split
+════════════════════════════════════════════════════════ -->
+<main id="main-content">
+<section class="hero" aria-label="Bannière principale">
+
+  <!-- Colonne texte -->
+  <div class="hero-content">
+    <div class="hero-badge" aria-label="Depuis 1980 · Certifié · Val d'Oise">
+      <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      Depuis 1980 · Val d'Oise
+    </div>
+
+    <h1 class="hero-title">
+      Faites briller<br>
+      <span class="text-gradient">vos locaux</span><br>
+      avec les experts.
+    </h1>
+
+    <p class="hero-lead">
+      Nos clients nous font confiance depuis plus de 40 ans.
+      Nettoyage de locaux, sols, fin de chantier et industriel —
+      sur mesure pour chaque espace.
+    </p>
+
+    <div class="hero-ctas">
+      <a href="contact.html" class="btn btn-primary">
+        Demander un devis gratuit
+        <span class="btn-icon" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </span>
+      </a>
+      <a href="#services" class="btn btn-ghost">
+        Nos services
+        <span class="btn-icon" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+        </span>
+      </a>
+    </div>
+
+    <div class="hero-stats" role="list" aria-label="Chiffres clés">
+      <div class="stat-item" role="listitem">
+        <span class="stat-value">40+</span>
+        <span class="stat-label">Ans d'expérience</span>
+      </div>
+      <div class="stat-item" role="listitem">
+        <span class="stat-value">100%</span>
+        <span class="stat-label">Sur mesure</span>
+      </div>
+      <div class="stat-item" role="listitem">
+        <span class="stat-value">Rapide</span>
+        <span class="stat-label">Intervention site</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Colonne image -->
+  <div class="hero-image-col" aria-hidden="true">
+    <img
+      src="images/PXL_20230915_061056175-1920w.webp"
+      alt="Équipe VOE Nettoyage en intervention"
+      width="960"
+      height="1280"
+      fetchpriority="high"
+      decoding="sync"
+    >
+    <div class="hero-image-overlay"></div>
+  </div>
+
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     SERVICES BENTO — 3 cards asymétriques
+════════════════════════════════════════════════════════ -->
+<section id="services" class="section" aria-labelledby="services-title">
+  <div class="container">
+
+    <div class="reveal" style="max-width:680px;margin-bottom:3rem;">
+      <div class="eyebrow">Nos prestations</div>
+      <h2 id="services-title" class="section-title">
+        Découvrez nos diverses prestations pour un nettoyage adapté à vos exigences
+      </h2>
+    </div>
+
+    <div class="services-bento">
+
+      <!-- Card Featured — Nettoyage de locaux -->
+      <a href="nettoyage-locaux.html" class="service-card-outer service-card-featured reveal" aria-label="Nettoyage de locaux — Formules pour les locaux">
+        <div class="service-card-inner">
+          <div class="service-card-img">
+            <img
+              src="images/nettoyageLocaux.webp"
+              alt="Technicien nettoyant un bureau professionnel"
+              width="800"
+              height="500"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="service-card-img-badge">Service #1</div>
+          </div>
+          <div class="service-card-body">
+            <h3>Nettoyage de locaux</h3>
+            <p>Bureaux, copropriétés, hôtels, restaurants — nous rendons chaque espace étincelant avec une attention aux détails irréprochable.</p>
+            <span class="service-card-link">
+              Formules pour les locaux
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card — Nettoyage de sols -->
+      <a href="nettoyage-sols.html" class="service-card-outer reveal reveal-delay-1" aria-label="Nettoyage de sols — Pour un sol impeccable">
+        <div class="service-card-inner">
+          <div class="service-card-img">
+            <img
+              src="images/NettoyageSols.webp"
+              alt="Machine de nettoyage de sols professionnel"
+              width="600"
+              height="440"
+              loading="lazy"
+              decoding="async"
+            >
+          </div>
+          <div class="service-card-body">
+            <h3>Nettoyage de sols</h3>
+            <p>Moquette, carrelage, parquet — méthode injection-extraction pour un résultat en profondeur.</p>
+            <span class="service-card-link">
+              Pour un sol impeccable
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Card — Nettoyage fin de chantier -->
+      <a href="nettoyage-fin-chantier.html" class="service-card-outer reveal reveal-delay-2" aria-label="Nettoyage de fin de chantier — Après sinistre ou chantier">
+        <div class="service-card-inner">
+          <div class="service-card-img">
+            <img
+              src="images/nettoyage_FinChantier.webp"
+              alt="Nettoyage d'un entrepôt après travaux"
+              width="600"
+              height="440"
+              loading="lazy"
+              decoding="async"
+            >
+          </div>
+          <div class="service-card-body">
+            <h3>Fin de chantier</h3>
+            <p>Évacuation de gravats, dépoussiérage complet et nettoyage postchantier pour livrer un espace impeccable.</p>
+            <span class="service-card-link">
+              Après sinistre ou chantier
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </span>
+          </div>
+        </div>
+      </a>
+
+    </div><!-- .services-bento -->
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION — Nettoyage de locaux (split)
+════════════════════════════════════════════════════════ -->
+<section class="section section--tinted" aria-labelledby="locaux-title">
+  <div class="container">
+    <div class="split-section">
+
+      <!-- Texte -->
+      <div class="split-text reveal">
+        <div class="eyebrow">Nettoyage de locaux</div>
+        <h2 id="locaux-title">
+          Confiez l'entretien de vos locaux à notre entreprise de nettoyage pour un rendu impeccable
+        </h2>
+        <p class="lead">Bureaux en copropriété, hôtels, restaurants… nous rendons vos espaces étincelants.</p>
+        <p>Pour vos bureaux, votre copropriété, votre hôtel, votre restaurant ou votre cabinet médical, notre entreprise de nettoyage est là pour vous offrir des résultats impeccables.</p>
+        <p>Nous comprenons l'importance pour vous de présenter des espaces propres et soignés pour créer une bonne impression sur vos clients et collaborateurs. Grâce à notre expertise et notre attention portée aux détails, nous assurons un <strong>nettoyage approfondi de vos locaux</strong>, en veillant à ce que chaque surface soit parfaitement entretenue.</p>
+        <p>Les prestations de notre entreprise reposent sur l'efficacité et la réactivité de notre équipe de professionnels d'entretien pour réaliser la mise en propreté de vitres, sols, mobilier, équipements et machines industrielles.</p>
+        <a href="nettoyage-locaux.html" class="btn btn-primary" style="width:fit-content;">
+          Nettoyage de locaux
+          <span class="btn-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </span>
+        </a>
+      </div>
+
+      <!-- Images -->
+      <div class="split-images reveal reveal-delay-1">
+        <img src="images/Val+d-Oise+entretien+Fév+2024_009-1920w.webp" alt="Agent d'entretien en action dans un couloir" width="400" height="300" loading="lazy" decoding="async">
+        <img src="images/Val+d-Oise+entretien+Fév+2024_029-1920w.webp" alt="Nettoyage de local professionnel" width="400" height="300" loading="lazy" decoding="async">
+        <img src="images/Val+d-Oise+entretien+Fév+2024_049-1920w.webp" alt="Salle d'attente propre et soignée" width="400" height="300" loading="lazy" decoding="async">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION — Nettoyage de sols (split reverse)
+════════════════════════════════════════════════════════ -->
+<section class="section" aria-labelledby="sols-title">
+  <div class="container">
+    <div class="split-section reverse">
+
+      <!-- Texte -->
+      <div class="split-text reveal">
+        <div class="eyebrow">Nettoyage de sols</div>
+        <h2 id="sols-title">
+          Redonnez vie à vos sols avec notre expertise en nettoyage de moquette et de tapis
+        </h2>
+        <p class="lead">Des sols impeccables et soignés pour une ambiance accueillante.</p>
+        <p>L'aspect de vos sols joue un rôle essentiel dans l'ambiance globale de vos espaces. Si l'entretien des revêtements des sols durs est considéré comme simple, la connaissance des spécificités de chacun reste nécessaire pour garantir leur pérennité.</p>
+        <p>Notre équipe est parfaitement formée pour utiliser les produits requis et pour obtenir un résultat sans équivoque. Sol dur ou sol souple : nous répondons de toutes les surfaces. Grâce à notre <strong>méthode d'injection extraction</strong>, nous éliminons en profondeur les taches, la saleté et les allergènes, laissant vos moquettes et tapis propres et rafraîchis.</p>
+        <a href="nettoyage-sols.html" class="btn btn-primary" style="width:fit-content;">
+          Nettoyage de sol
+          <span class="btn-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </span>
+        </a>
+      </div>
+
+      <!-- Images -->
+      <div class="split-images reveal reveal-delay-1">
+        <img src="images/AdobeStock_169381270-252afe74-1920w.webp" alt="Nettoyage de moquette par injection-extraction" width="400" height="300" loading="lazy" decoding="async">
+        <img src="images/AdobeStock_169381362-1920w.webp" alt="Machine de nettoyage de sol en action" width="400" height="300" loading="lazy" decoding="async">
+        <img src="images/AdobeStock_265689111-b0046735-1920w.webp" alt="Nettoyage de tapis bleu avec machine rotative" width="400" height="300" loading="lazy" decoding="async">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION — Fin de chantier (split)
+════════════════════════════════════════════════════════ -->
+<section class="section section--tinted" aria-labelledby="chantier-title">
+  <div class="container">
+    <div class="split-section">
+
+      <!-- Texte -->
+      <div class="split-text reveal">
+        <div class="eyebrow">Fin de chantier</div>
+        <h2 id="chantier-title">
+          Entretien et nettoyage de fin de chantier ou après un sinistre
+        </h2>
+        <p class="lead">Laissez-nous prendre en charge le nettoyage postchantier et l'évacuation de gravats.</p>
+        <p>Après la finalisation d'un projet de construction ou de rénovation, il est essentiel de laisser une impression de perfection. Notre entreprise propose un service spécialisé de nettoyage postchantier incluant l'évacuation des gravats.</p>
+        <p>Nous retirons les débris, dépoussiérerons chaque recoin et rendons votre <strong>espace aussi propre que possible</strong>. Grâce à notre grande connaissance des techniques de nettoyage, nous étendons nos services jusqu'au nettoyage de panneaux solaires, souvent situés sur les toits.</p>
+        <a href="nettoyage-fin-chantier.html" class="btn btn-primary" style="width:fit-content;">
+          Nettoyage de fin de chantier
+          <span class="btn-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </span>
+        </a>
+      </div>
+
+      <!-- Images -->
+      <div class="split-images reveal reveal-delay-1">
+        <img src="images/AdobeStock_398353144-c4033171-1920w.webp" alt="Chantier avant nettoyage postchantier" width="400" height="300" loading="lazy" decoding="async">
+        <img src="images/AdobeStock_398764312-1920w.webp" alt="Nettoyage d'un sol de grand espace commercial" width="400" height="300" loading="lazy" decoding="async">
+        <img src="images/AdobeStock_412704729-12c1c43f-1920w.webp" alt="Résultat final après nettoyage de fin de chantier" width="400" height="300" loading="lazy" decoding="async">
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION — Points forts (dark)
+════════════════════════════════════════════════════════ -->
+<section class="section section--dark" aria-labelledby="features-title">
+  <div class="container">
+
+    <div class="reveal" style="text-align:center;max-width:660px;margin:0 auto;">
+      <div class="eyebrow">Pourquoi nous choisir</div>
+      <h2 id="features-title" class="section-title" style="color:#fff;">
+        Une entreprise de confiance pour une propreté optimale de vos locaux
+      </h2>
+      <p class="section-subtitle" style="margin:1rem auto 0;">
+        Nous réalisons le nettoyage sur mesure et adapté à vos exigences des sols, tissus et vitres.
+      </p>
+    </div>
+
+    <div class="features-grid">
+
+      <div class="feature-item reveal">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+          </svg>
+        </div>
+        <h3>Plus de 40 ans d'expérience</h3>
+        <p>Depuis 1980, nous mettons notre savoir-faire au service de vos espaces. Fiabilité et professionnalisme éprouvés.</p>
+      </div>
+
+      <div class="feature-item reveal reveal-delay-1">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            <path d="M9 12l2 2 4-4"/>
+          </svg>
+        </div>
+        <h3>Nettoyage sur mesure</h3>
+        <p>Chaque intervention est adaptée à vos besoins spécifiques. Nous concevons un plan de nettoyage personnalisé pour votre activité.</p>
+      </div>
+
+      <div class="feature-item reveal reveal-delay-2">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+            <circle cx="9" cy="7" r="4"/>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+          </svg>
+        </div>
+        <h3>Une clientèle satisfaite</h3>
+        <p>Notre réputation repose sur la satisfaction de nos clients. Chaque espace livré reflète notre engagement pour la qualité.</p>
+      </div>
+
+      <div class="feature-item reveal reveal-delay-3">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <polyline points="12 6 12 12 16 14"/>
+          </svg>
+        </div>
+        <h3>Intervention rapide sur site</h3>
+        <p>Disponibles du lundi au vendredi de 08h30 à 18h00. Réactivité garantie pour vos besoins d'entretien urgents.</p>
+      </div>
+
+    </div><!-- .features-grid -->
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION — CTA Central
+════════════════════════════════════════════════════════ -->
+<section class="section" aria-label="Appel à l'action">
+  <div class="container">
+    <div class="cta-banner reveal">
+      <div>
+        <div class="eyebrow" style="background:rgba(255,255,255,0.15);color:rgba(255,255,255,0.9);">Notre savoir-faire</div>
+        <h2>Notre savoir-faire en nettoyage nous permet de répondre à toutes vos exigences</h2>
+        <p>Contactez-nous pour une écoute attentive de vos besoins et la réalisation d'un devis.</p>
+      </div>
+      <div class="btn-wrapper">
+        <a href="contact.html" class="btn btn-white">
+          L'entretien avec V.O.E
+          <span class="btn-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     SECTION — Rejoindre nos équipes
+════════════════════════════════════════════════════════ -->
+<section class="section section--tinted" aria-labelledby="join-title">
+  <div class="container">
+    <div class="join-grid">
+
+      <div class="join-text reveal">
+        <div class="eyebrow">Rejoignez-nous</div>
+        <h2 id="join-title">
+          Venez rejoindre nos équipes d'entretien et bénéficiez de l'expertise de notre entreprise
+        </h2>
+        <p class="lead">Recevez une formation sur l'équipement et les produits pour en avoir une parfaite maîtrise.</p>
+        <p>Rejoignez notre entreprise de renom et faites partie d'une équipe dynamique et passionnée ! Nous offrons des postes en alternance, en contrat à durée déterminée (CDD) ou en contrat à durée indéterminée (CDI) avec de belles perspectives d'évolution.</p>
+        <p>En tant que nouvel arrivant, vous bénéficierez d'une formation complète sur les <strong>techniques de nettoyage</strong>, l'utilisation d'équipements spécialisés et la manipulation de produits de qualité. Nous sommes attachés au développement de nos employés et nous veillerons à vous accompagner dans votre progression professionnelle.</p>
+        <a href="contact.html" class="btn btn-primary" style="width:fit-content;">
+          Prenez contact avec nous
+          <span class="btn-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </span>
+        </a>
+      </div>
+
+      <div class="join-visual reveal reveal-delay-1">
+        <img src="images/Val-d-Oise-entretien-F-C3-A9v-2024_003-1920w.webp" alt="Équipe VOE Nettoyage au travail" width="800" height="600" loading="lazy" decoding="async">
+        <div class="join-visual-overlay" aria-hidden="true"></div>
+        <div class="join-visual-badge" aria-label="Postes disponibles : alternance, CDD, CDI">
+          <strong>Alternance · CDD · CDI</strong>
+          <span>Postes disponibles</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main><!-- #main-content -->
+
+<!-- ═══════════════════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════════════════ -->
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo" aria-label="VOE Nettoyage — Accueil">
+          <img src="images/logo_SansFond.png" alt="Val d'Oise Entretien" width="130" height="46">
+        </a>
+        <p class="footer-tagline">
+          Entreprise de nettoyage professionnelle au service de vos locaux depuis 1980.
+          Notre mission, votre satisfaction.
+        </p>
+        <address class="footer-address">
+          7 Rue du Clos Pollet<br>
+          95620 Parmain, France
+        </address>
+        <div class="footer-social" aria-label="Réseaux sociaux">
+          <a href="#" aria-label="Facebook VOE Nettoyage" rel="noopener noreferrer">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="nettoyage-locaux.html">Nettoyage de locaux</a></li>
+          <li><a href="nettoyage-sols.html">Nettoyage de sols</a></li>
+          <li><a href="nettoyage-fin-chantier.html">Fin de chantier</a></li>
+          <li><a href="nettoyage-industriel.html">Nettoyage industriel</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Horaires & contact -->
+      <div class="footer-col">
+        <h4>Horaires</h4>
+        <div class="footer-hours-list">
+          <div class="footer-hours-row">
+            <span class="day">Lun — Ven</span>
+            <span class="time">08:30 – 18:00</span>
+          </div>
+          <div class="footer-hours-row">
+            <span class="day">Sam — Dim</span>
+            <span class="time" style="color:rgba(255,255,255,0.35);">Fermé</span>
+          </div>
+        </div>
+        <div style="margin-top:1.5rem;">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:contact@voenettoyage.fr">Envoyez-nous un e-mail</a></li>
+            <li><a href="contact.html">Prendre rendez-vous</a></li>
+          </ul>
+        </div>
+      </div>
+
+    </div><!-- .footer-grid -->
+
+    <div class="footer-bottom">
+      <p class="footer-copyright">© 2026 Val d'Oise Entretien. Tous droits réservés.</p>
+      <nav class="footer-legal" aria-label="Liens légaux">
+        <a href="#">Mentions légales</a>
+        <a href="#">Vie privée</a>
+        <a href="#">Info cookies</a>
+      </nav>
+    </div>
+
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
