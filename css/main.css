@@ -167,6 +167,18 @@ ul { list-style: none; }
   box-shadow: 0 8px 28px rgba(0,0,0,0.18);
 }
 
+.btn-outline {
+  background: transparent;
+  color: var(--accent);
+  border: 1.5px solid var(--accent);
+}
+.btn-outline:hover {
+  background: var(--accent);
+  color: var(--white);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 24px rgba(43,141,220,0.35);
+}
+
 /* Button trailing icon-in-icon (Double-bezel button pattern) */
 .btn-icon {
   width: 2rem;
@@ -547,6 +559,14 @@ ul { list-style: none; }
   background: linear-gradient(to top, rgba(24,24,27,0.9) 0%, rgba(24,24,27,0.5) 55%, rgba(24,24,27,0.25) 100%);
 }
 .page-hero-content { position: relative; z-index: 2; width: 100%; }
+.page-hero-subtitle {
+  margin-top: 0.875rem;
+  font-size: clamp(1rem, 1.6vw, 1.25rem);
+  color: rgba(255,255,255,0.82);
+  font-weight: 400;
+  max-width: 600px;
+  line-height: 1.55;
+}
 .page-hero h1 {
   font-size: clamp(2rem, 4.5vw, 3.25rem);
   font-weight: 800;
